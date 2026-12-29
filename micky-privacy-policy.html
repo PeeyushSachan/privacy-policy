@@ -1,219 +1,157 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy • Micky: mic to speaker &amp; voice changer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How TechFoon’s Micky app handles live microphone audio, children’s privacy, advertising and privacy choices in each edition.">
+  <title>Micky Privacy Policy | TechFoon</title>
   <style>
     :root {
-      --bg: #0f172a;            /* slate-900 */
-      --panel: #0b1222;         /* slightly lighter */
-      --card: #111827;          /* gray-900 */
-      --text: #e5e7eb;          /* gray-200 */
-      --muted: #9ca3af;         /* gray-400 */
-      --brand: #5B86E5;         /* brand blue */
-      --brand2:#36D1DC;         /* brand teal */
-      --accent: #22d3ee;        /* cyan-400 */
-      --radius: 16px;
-      --shadow: 0 10px 30px rgba(0,0,0,.25);
-      --maxw: 940px;
+      color-scheme: dark;
+      --bg: #0f172a;
+      --panel: #0a1325;
+      --line: #2b3c55;
+      --text: #eef4ff;
+      --muted: #bac9df;
+      --accent: #65e5ec;
     }
     * { box-sizing: border-box; }
-    html, body { height: 100%; }
     body {
       margin: 0;
-      font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
-      background: radial-gradient(1200px 600px at 10% -10%, rgba(91,134,229,.20), transparent 60%),
-                  radial-gradient(900px 500px at 110% 10%, rgba(54,209,220,.16), transparent 55%),
-                  var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      background: radial-gradient(ellipse 900px 650px at 5% 0%, #203965, transparent),
+                  radial-gradient(ellipse 700px 600px at 100% 5%, #133f50, transparent), var(--bg);
+      font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+      overflow-wrap: anywhere;
     }
-    .wrap { max-width: var(--maxw); margin: 40px auto; padding: 0 20px; }
-    .hero {
-      background: linear-gradient(135deg, rgba(91,134,229,.25), rgba(54,209,220,.2));
-      border: 1px solid rgba(148,163,184,.15);
-      box-shadow: var(--shadow);
-      border-radius: var(--radius);
-      padding: 28px 26px;
-      display: grid;
-      gap: 14px;
+    .wrap { width: min(920px, 94%); margin: clamp(16px, 5vw, 52px) auto; }
+    header, main { border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 14px 40px #0002; }
+    header {
+      background: linear-gradient(115deg, #203d72, #103c4c);
+      padding: clamp(22px, 5vw, 44px);
     }
-    .title { display:flex; align-items:center; gap:12px; flex-wrap: wrap; }
+    .brand { display: flex; gap: 12px; align-items: center; font-weight: 650; }
     .logo {
-      width: 40px; height: 40px; border-radius: 10px;
-      background: conic-gradient(from 90deg, var(--brand), var(--brand2));
-      display:grid; place-items:center; color:white; font-weight:700;
-      box-shadow: 0 6px 18px rgba(0,0,0,.25);
+      display: grid; place-items: center; width: 42px; height: 42px; flex: none;
+      background: linear-gradient(130deg, #8db9ff, var(--accent)); color: #091527;
+      font-weight: 800; font-size: 1.4rem; border-radius: 12px;
     }
-    h1 { font-size: 1.6rem; line-height: 1.2; margin: 0; }
-    .tag { color: var(--muted); font-weight: 500; }
-    .meta { display:flex; gap:18px; flex-wrap: wrap; font-size:.95rem; color: var(--muted); }
-    .badge {
-      display:inline-flex; align-items:center; gap:8px;
-      background: rgba(2,6,23,.6);
-      border: 1px solid rgba(148,163,184,.12);
-      color: var(--text);
-      padding: 8px 12px; border-radius: 999px;
-    }
-    .content {
-      margin-top: 22px;
-      background: rgba(2,6,23,.55);
-      border: 1px solid rgba(148,163,184,.12);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-    section { padding: 26px 26px; }
-    section + section { border-top: 1px solid rgba(148,163,184,.12); }
-    h2 { margin: 0 0 10px; font-size: 1.25rem; }
+    h1, h2, h3 { line-height: 1.22; letter-spacing: -.025em; }
+    h1 { font-size: clamp(2rem, 6vw, 3.1rem); margin: 24px 0 12px; }
+    h2 { font-size: 1.4rem; margin: 0 0 14px; }
+    h3 { font-size: 1.1rem; margin: 20px 0 8px; }
     p { margin: 0 0 12px; }
-    ul { margin: 0 0 12px 16px; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .perms {
-      width: 100%; border-collapse: collapse; margin: 8px 0 14px;
-      border: 1px solid rgba(148,163,184,.12);
+    p:last-child { margin-bottom: 0; }
+    .intro { font-size: 1.1rem; max-width: 63ch; }
+    .meta, footer { font-size: .92rem; color: var(--muted); margin-top: 20px; }
+    nav { display: flex; gap: 8px 20px; flex-wrap: wrap; margin: 22px 4px; }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:hover { color: white; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    main { background: var(--panel); }
+    section { padding: clamp(20px, 4vw, 36px); scroll-margin-top: 12px; }
+    section + section { border-top: 1px solid var(--line); }
+    .editions { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .edition { background: #101e34; border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+    .edition h3 { margin: 0 0 10px; }
+    .edition small { color: var(--accent); font-weight: 650; display: block; margin-bottom: 8px; }
+    .note { color: var(--muted); margin-top: 16px; font-size: .96rem; }
+    ul { padding-left: 1.3em; margin: 10px 0 0; }
+    li + li { margin-top: 10px; }
+    li::marker { color: var(--accent); }
+    footer { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    @media (max-width: 680px) {
+      .editions { grid-template-columns: 1fr; }
+      .edition { padding: 16px; }
     }
-    .perms th, .perms td { padding: 12px 14px; vertical-align: top; }
-    .perms thead th {
-      text-align: left; background: rgba(15,23,42,.6); font-weight: 600;
-    }
-    .perms tbody tr { border-top: 1px solid rgba(148,163,184,.12); }
-    .footer {
-      margin: 22px 0 0; font-size: .95rem; color: var(--muted);
-    }
-    .note { color: var(--muted); font-size: .95rem; }
-    .brand {
-      background: linear-gradient(90deg, var(--brand), var(--brand2));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      font-weight: 700;
-    }
-    @media (max-width: 640px) {
-      .wrap { margin: 24px auto; }
-      section { padding: 20px; }
+    @media print {
+      :root { color-scheme: light; --text: black; --muted: #333; --accent: #064670; --line: #aaa; }
+      body, header, main, .edition { background: white; box-shadow: none; }
+      .wrap { width: 100%; margin: 0; }
+      nav, .logo, footer a { display: none; }
+      .edition, h2, h3 { break-inside: avoid; }
+      h2, h3 { break-after: avoid; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="hero">
-      <div class="title">
-        <div class="logo">M</div>
-        <div>
-          <h1>Privacy Policy — <span class="brand">Micky</span></h1>
-          <div class="tag">mic to speaker &amp; voice changer</div>
+  <div class="wrap" id="top">
+    <header>
+      <div class="brand"><span class="logo" aria-hidden="true">M</span> Micky: Mic to Speaker &amp; Voice Changer</div>
+      <h1>Privacy Policy</h1>
+      <p class="intro">Micky processes your voice on your device for live playback. It does not save recordings or upload microphone audio to TechFoon, advertisers or other online services.</p>
+      <p class="meta">Published by TechFoon · Last updated <time datetime="2026-12-29">December 29, 2026</time></p>
+    </header>
+    <nav aria-label="Privacy policy sections">
+      <a href="#editions">Your edition</a>
+      <a href="#permissions">Microphone</a>
+      <a href="#children">Children</a>
+      <a href="#ads">Ads and services</a>
+      <a href="#choices">Your choices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <main>
+      <section id="editions">
+        <h2>Which edition do you use?</h2>
+        <p>This policy covers TechFoon’s Android app Micky (com.techfoon.micky). You can use Micky without creating an account. The app’s network and advertising features depend on the edition.</p>
+        <div class="editions">
+          <div class="edition">
+            <small>Offline · Version 1.4.1 (6)</small>
+            <h3>Amazon Appstore and Google Play closed testing</h3>
+            <p>These builds work without internet access. They contain no ads, advertising identifiers, analytics SDKs or remote configuration services. Micky does not collect or share personal data through these builds.</p>
+            <p>Tap the information icon in the app to read the offline privacy notice.</p>
+          </div>
+          <div class="edition">
+            <small>Ad-supported · Version 1.4.1 (6)</small>
+            <h3>Indus / PhonePe Appstore</h3>
+            <p>This build checks an online setting to decide whether to show banner ads. Google’s advertising services may process device and usage information when enabled.</p>
+            <p>The app menu includes a Privacy Policy link. See <a href="#ads">ads and services</a> for details.</p>
+          </div>
         </div>
-      </div>
-      <div class="meta">
-        <div class="badge">Ad Supported</div>
-        <div>Publisher: <strong>TechFoon</strong></div>
-        <div>Last updated: <strong>November 12, 2025</strong></div>
-      </div>
-    </div>
-
-    <div class="content">
-      <section id="intro">
-        <p><strong>TechFoon</strong> built the <strong>Micky</strong> app as an <strong>Ad‑Supported</strong> application. This Service is provided by TechFoon at no charge and is intended for use as‑is.</p>
-        <p>This page informs visitors regarding our policies on the collection, use, and disclosure of Personal Information for anyone who chooses to use our Service.</p>
-        <p>By using the Service, you agree to the collection and use of information in accordance with this policy. The Personal Information that we collect is used to provide and improve the Service. We will not use or share your information with anyone except as described in this Privacy Policy.</p>
-        <p>Unless otherwise defined here, terms used in this Privacy Policy have the same meanings as in our Terms and Conditions.</p>
+        <p class="note">Both editions use the same version number. Check the store you installed from and the app’s menu. Older Google Play builds may also contain ads. If you see ads, follow the advertising guidance below.</p>
       </section>
-
-      <section id="info">
-        <h2>Information Collection and Use</h2>
-        <p>For a better experience, while using our Service we may ask you to provide certain personally identifiable information. Any information requested will be retained and used as described in this policy.</p>
-        <p>The app uses third‑party services that may collect information used to identify you:</p>
-        <ul>
-          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services</a></li>
-          <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob (Google Mobile Ads)</a></li>
-          <li><a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin</a> (if enabled)</li>
-        </ul>
-        <p class="note">Note: Depending on your region, a consent prompt may appear (e.g., GDPR). Your ad preferences can be updated from the consent dialog when available.</p>
-      </section>
-
       <section id="permissions">
-        <h2>Permissions &amp; How We Use Them</h2>
-        <table class="perms">
-          <thead>
-            <tr><th>Permission</th><th>Purpose</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><code>RECORD_AUDIO</code></td>
-              <td>Capture microphone input and route it to the speaker and voice‑processing effects.</td>
-            </tr>
-            <tr>
-              <td><code>INTERNET</code></td>
-              <td>Load and display advertisements (AdMob) and required third‑party SDK resources.</td>
-            </tr>
-            <tr>
-              <td><code>WAKE_LOCK</code></td>
-              <td>Allow audio playback to continue while the device screen is off/locked.</td>
-            </tr>
-            <tr>
-              <td><code>FOREGROUND_SERVICE</code></td>
-              <td>Keep the audio session stable during active use without interruptions.</td>
-            </tr>
-          </tbody>
-        </table>
+        <h2>Microphone access and live playback</h2>
+        <p>Android calls the microphone permission <code>RECORD_AUDIO</code>. Micky needs it to pick up sound when you start the microphone. Granting permission alone does not start playback.</p>
+        <p>When you tap the microphone button, Micky briefly holds audio in memory to adjust volume, apply the equalizer and voice effects, and play sound through the device’s selected output. That may be a speaker, headphones or a connected Bluetooth device. People nearby may hear what the microphone picks up.</p>
+        <p>Micky uses <code>MODIFY_AUDIO_SETTINGS</code> for audio playback. Tap the microphone button again or move the app into the background to stop the session. Micky keeps no audio files or recording history.</p>
       </section>
-
-      <section id="logs">
-        <h2>Log Data</h2>
-        <p>In case of an error in the app, we collect data and information (through third‑party products) called Log Data. This may include your device Internet Protocol (“IP”) address, device name, operating system version, app configuration while using our Service, the time and date of use, and other statistics.</p>
-      </section>
-
-      <section id="cookies">
-        <h2>Cookies</h2>
-        <p>This Service does not use cookies explicitly. However, the app may use third‑party code and libraries that use “cookies” to collect information and improve their services. You can choose to accept or refuse these cookies. Refusing cookies may limit some features.</p>
-      </section>
-
-      <section id="providers">
-        <h2>Service Providers</h2>
-        <p>We may employ third‑party companies and individuals for the following reasons:</p>
-        <ul>
-          <li>To facilitate our Service</li>
-          <li>To provide the Service on our behalf</li>
-          <li>To perform Service‑related tasks</li>
-          <li>To assist us in analyzing how the Service is used</li>
-        </ul>
-        <p>These third parties may have access to your Personal Information to perform tasks assigned by us. They are obligated not to disclose or use the information for any other purpose.</p>
-      </section>
-
-      <section id="security">
-        <h2>Security</h2>
-        <p>We value your trust in providing your Personal Information, thus we strive to use commercially acceptable means of protection. But remember that no method of transmission over the Internet, or electronic storage, is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
-      </section>
-
-      <section id="links">
-        <h2>Links to Other Sites</h2>
-        <p>This Service may contain links to external sites. If you click a third‑party link, you will be directed to that site. We strongly advise you to review the Privacy Policy of those websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third‑party sites or services.</p>
-      </section>
-
       <section id="children">
-        <h2>Children’s Privacy</h2>
-        <p>These Services are not directed to anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If we discover that a child under 13 has provided us with personal information, we will delete it immediately. If you are a parent or guardian and are aware that your child has provided us with personal information, please contact us so that we can take necessary actions.</p>
+        <h2>Children’s privacy</h2>
+        <p>Children, including those under 13, are among Micky’s intended users. We recommend the offline edition for children. It has no advertising, online tracking, account creation or public sharing features.</p>
+        <p>Parents and guardians can help children choose an audio output and manage microphone permission. Remind children that anyone near a connected speaker can hear them. Children should ask an adult for help instead of sending us personal details.</p>
+        <p>The ad-supported edition can contact third-party services as described below. If you believe a child has shared personal information with TechFoon, <a href="#contact">contact us</a> so we can investigate and delete information we hold where appropriate.</p>
       </section>
-
-      <section id="changes">
-        <h2>Changes to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. Changes are effective immediately after posting.</p>
+      <section id="ads">
+        <h2>Ads and online services</h2>
+        <p>This section applies to the ad-supported edition. These services do not receive your microphone audio from Micky.</p>
+        <h3>ConfigCat</h3>
+        <p>Micky uses an internet connection to download a setting that controls whether ads are enabled. This request can occur even when you see no ads. ConfigCat’s delivery network receives the connection’s IP address to respond. Micky caches the setting on your device and does not send a user profile to ConfigCat. See <a href="https://configcat.com/policies/privacy/">ConfigCat’s privacy policy</a>.</p>
+        <h3>Google AdMob</h3>
+        <p>When advertising is enabled, Google’s Mobile Ads SDK may collect and share your IP address, approximate location inferred from that address, app and ad interactions, diagnostic information and device identifiers such as the Android advertising ID and app set ID. Google uses this information to deliver and measure ads, analyze performance and prevent fraud.</p>
+        <p>You may see a consent prompt depending on your region and settings. If available, open <strong>Ad privacy options</strong> in Micky’s menu to review or change your choices. See <a href="https://policies.google.com/technologies/ads">how Google uses information for ads</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
       </section>
-
+      <section id="choices">
+        <h2>Your choices, retention and deletion</h2>
+        <ul>
+          <li><strong>Microphone.</strong> Open your device settings, select Apps, then Micky, Permissions and Microphone. You can withdraw access at any time. Menu names vary by device. Live audio requires permission.</li>
+          <li><strong>Local data.</strong> Clear Micky’s app storage or uninstall it to remove locally stored settings and cached data. Clearing storage may reset consent choices. There are no saved voice recordings to delete.</li>
+          <li><strong>Advertising data.</strong> Where available, manage or delete your advertising ID in Android’s privacy settings. Clearing Micky’s storage does not erase data already held by service providers. Their policies explain retention and deletion options.</li>
+          <li><strong>Support requests.</strong> If you email us, we receive your email address and the details you provide. We use them to respond and resolve your request. We retain correspondence only as long as needed for that purpose or to meet legal obligations. You can request access, correction or deletion by email.</li>
+        </ul>
+      </section>
+      <section id="security">
+        <h2>Security and external services</h2>
+        <p>Audio processing stays on your device. The ad-supported edition uses encrypted HTTPS connections for remote configuration. Keep your device up to date and check which speaker is connected before turning on the microphone.</p>
+        <p>When you visit this page, follow an external link or use an app store, the website host, browser or store may process information independently under its own privacy policy. This page uses no analytics scripts or external fonts.</p>
+      </section>
       <section id="contact">
-        <h2>Contact Us</h2>
-        <p>If you have any questions or suggestions about our Privacy Policy, feel free to contact us:</p>
-        <p>Email: <a href="mailto:techfoon.com@gmail.com">techfoon.com@gmail.com</a></p>
+        <h2>Questions or privacy requests</h2>
+        <p>Email TechFoon at <a href="mailto:techfoon.com@gmail.com">techfoon.com@gmail.com</a>. The offline app also lists <a href="mailto:techfooncom@gmail.com">techfooncom@gmail.com</a> for support. Please mention the store and app version if you know them. Do not send passwords, voice recordings or a child’s identifying details.</p>
+        <p class="note">We will post updates to this policy here and change the date at the top of the page.</p>
       </section>
-    </div>
-
-    <p class="footer">© 2025 TechFoon. All rights reserved.</p>
+    </main>
+    <footer><span>© 2026 TechFoon</span><a href="#top">Back to top ↑</a></footer>
   </div>
 </body>
 </html>
